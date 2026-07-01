@@ -1,10 +1,10 @@
-# 🔥 ROCK-CODE-BRUTAL - Psychological Warfare To-Do List
+# 🔥 Todo Free - Psychological Warfare To-Do List
 
 > **"Complete or Die"** - A brutal productivity tool that doesn't coddle you.
 
 ## 🎯 What Is This?
 
-**Rock-Code-Brutal** is not your typical to-do list. This is a **psychological warfare productivity tool** designed to force you into action through negative gamification, intimidation, and brutal honesty.
+**Todo Free** is not your typical to-do list. This is a **psychological warfare productivity tool** designed to force you into action through negative gamification, intimidation, and brutal honesty.
 
 Forget gentle reminders. This app will:
 - ⚡ **Insult you** when you procrastinate
@@ -51,8 +51,8 @@ Built with **Vanilla JavaScript, HTML, and CSS** for maximum speed and hackabili
 
 ### 1. Download or Clone
 ```bash
-git clone https://github.com/yourusername/rock-code-brutal.git
-cd rock-code-brutal
+git clone https://github.com/Rock-Sole-Engineer/todo-free.git
+cd todo-free
 ```
 
 ### 2. Add Sound Effects (Optional)
@@ -141,7 +141,7 @@ survivalRate = (completedTasks / totalTasks) * 100 - (overdueTasks * 20)
 ## 📁 Project Structure
 
 ```
-rock-code-brutal/
+todo-free/
 ├── index.html              # Main HTML structure
 ├── style.css               # Brutal styling & animations
 ├── script.js               # Modular JavaScript
@@ -305,7 +305,7 @@ MIT License - Do whatever you want with this code. Just don't blame me if it mak
 
 ## 🙏 Credits
 
-**Created by**: Rock (Rock-Code-Brutal Project)
+**Created by**: Rock-Sole-Engineer
 
 **Inspired by**:
 - Terminal hackers everywhere
@@ -324,8 +324,7 @@ MIT License - Do whatever you want with this code. Just don't blame me if it mak
 Having issues? Too bad. Debug it yourself, that's the brutal way.
 
 Just kidding. Open an issue on GitHub or:
-- Email: youremail@example.com
-- Twitter: @yourhandle
+- Email: rockerbest06@gmail.com
 
 ---
 
@@ -343,15 +342,14 @@ This app believes in:
 - ✅ Results over feelings
 - ✅ Productivity through intimidation
 
-**Welcome to Rock-Code-Brutal. Complete or die. 🔥**
+**Welcome to Todo Free. Complete or die. 🔥**
 
 ---
 
 ## 🔗 Links
 
-- **GitHub**: https://github.com/yourusername/rock-code-brutal
-- **Demo**: https://yourusername.github.io/rock-code-brutal
-- **PRO Version**: https://gumroad.com/l/todopro
+- **GitHub**: https://github.com/Rock-Sole-Engineer/todo-free
+- **Demo**: https://rock-sole-engineer.github.io/todo-free
 
 ---
 
