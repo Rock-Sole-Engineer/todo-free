@@ -324,7 +324,7 @@ MIT License - Do whatever you want with this code. Just don't blame me if it mak
 Having issues? Too bad. Debug it yourself, that's the brutal way.
 
 Just kidding. Open an issue on GitHub or:
-- Email: rockerbest06@gmail.com
+- Email: RockCher31@proton.me
 
 ---
 
